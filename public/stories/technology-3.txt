@@ -1,0 +1,13 @@
+The Bulletin | Fictional sample story
+
+Students build a caption tool that works offline
+
+A student team has built a classroom captioning tool that works without an internet connection.
+
+The prototype runs on an ordinary laptop.
+
+Students at the back of the room welcomed the clearer access to lectures.
+
+Its designers are now testing how well it handles overlapping voices.
+
+The next trial will include two additional languages.

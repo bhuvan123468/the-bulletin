@@ -1,0 +1,18 @@
+.category-filter {
+    margin: 20px 0;
+  }
+  
+  .category-filter button {
+    margin: 5px;
+    padding: 8px 15px;
+    border: none;
+    background-color: #1e88e5;
+    color: white;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .category-filter button:hover {
+    background-color: #1565c0;
+  }

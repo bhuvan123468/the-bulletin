@@ -1,0 +1,13 @@
+The Bulletin | Fictional sample story
+
+Cloud outage delays deliveries across town
+
+A software outage disrupted local delivery services during the busiest part of the afternoon.
+
+Drivers lost access to their scheduled routes for nearly three hours.
+
+Several businesses reported losses after customers cancelled late orders.
+
+Engineers traced the failure to a configuration change.
+
+A backup dispatch system is now being tested.
